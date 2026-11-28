@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Product Moving Strip */
+
+.product-marquee {
+  width: 100%;
+  overflow: hidden;
+  background: #f5c906;
+  padding: 16px 0;
+}
+
+.product-marquee-track {
+  display: flex;
+  width: max-content;
+  animation: product-marquee-scroll 35s linear infinite;
+}
+
+.product-marquee-group {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 50px;
+  padding-right: 50px;
+}
+
+.product-marquee-item {
+  flex-shrink: 0;
+  white-space: nowrap;
+  color: black;
+  font-size: 25px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+
+/* Continuous Animation */
+
+@keyframes product-marquee-scroll {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* Pause when mouse is over the strip */
+
+.product-marquee:hover .product-marquee-track {
+  animation-play-state: paused;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 640px) {
+  .product-marquee-group {
+    gap: 30px;
+    padding-right: 30px;
+  }
+
+  .product-marquee-item {
+    font-size: 20px;
+  }
+}
