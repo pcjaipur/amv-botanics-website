@@ -138,7 +138,7 @@ export default function Hero() {
         </div>
 
         {/* Company Statistics */}
-        <div className="mx-auto mt-16 grid max-w-7xl grid-cols-1 gap-5 border-t border-[#173D2B]/15 pt-10 sm:grid-cols-3">
+        <div className="mx-auto mt-16 grid max-w-7xl grid-cols-1 gap-5 border-t border-[#173D2B]/15 pt-10 sm:grid-cols-4">
 
           <div className="text-center sm:text-left">
             <h3 className="font-serif text-4xl text-[#173D2B]">
@@ -169,7 +169,12 @@ export default function Hero() {
               Ayurvedic Manufacturing Journey
             </p>
           </div>
-
+          <div className="text-center sm:text-left">
+            <h3 className="font-serif text-4xl text-[#173D2B]">
+              100<span className="text-[#9A7438]">+</span>
+            </h3>
+            <p className="mt-2 text-sm text-[#647267]">Premier Clients</p>
+          </div>
         </div>
       </section>
     </>

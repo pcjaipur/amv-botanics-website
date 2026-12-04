@@ -7,6 +7,7 @@ import ProductMarquee from "./components/ProductMarquee";
 import Footer from "./components/Footer";
 import Quality from "./components/Quality";
 import Contact from "./components/Contact";
+import Expertise from "./components/Expertise";
 
 import privateLabelImage from "./assets/private-label-products-reference.png";
 
@@ -170,6 +171,10 @@ function App() {
       <section id="about" className="scroll-mt-28 relative"></section> 
       
       <About />
+
+      {/* =================Our Expertise Section===========*/}
+
+      <Expertise />
 
       {/* ================= PRODUCT NAMES MARQUEE ================= */}
       <ProductMarquee />
