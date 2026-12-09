@@ -206,7 +206,7 @@ function Navbar() {
   const [mobileProductsOpen, setMobileProductsOpen] = useState(false);
   const [activeCategory, setActiveCategory] = useState("Juice Range");
 
-  // Navigation links (Products has its own dropdown)
+  // Navigation links
   const navLinks = [
     { name: "Home", href: "#home" },
     { name: "About", href: "#about" },
@@ -377,14 +377,29 @@ function Navbar() {
           ))}
         </div>
 
-        {/* BUSINESS ENQUIRY BUTTON */}
-        <a
-          href="#contact"
-          onClick={closeMenus}
-          className="hidden whitespace-nowrap rounded-full bg-green-900 px-5 py-3 text-sm font-semibold text-white transition hover:bg-green-800 xl:block"
-        >
-          Business Enquiry
-        </a>
+        {/* DESKTOP D&B SEAL + BUSINESS ENQUIRY */}
+        <div className="hidden xl:flex items-center gap-4 shrink-0">
+
+          <iframe
+            id="Iframe1"
+            src="https://dunsregistered.dnb.com/SealAuthentication.aspx?Cid=1"
+            width="114"
+            height="97"
+            frameBorder="0"
+            scrolling="no"
+            title="Dun & Bradstreet Registered Seal"
+            className="shrink-0"
+          />
+
+          <a
+            href="#contact"
+            onClick={closeMenus}
+            className="whitespace-nowrap rounded-full bg-green-900 px-5 py-3 text-sm font-semibold text-white transition hover:bg-green-800"
+          >
+            Business Enquiry
+          </a>
+
+        </div>
 
         {/* MOBILE MENU BUTTON */}
         <button
@@ -511,6 +526,19 @@ function Navbar() {
               >
                 Business Enquiry
               </a>
+
+              {/* MOBILE D&B REGISTERED SEAL */}
+              <div className="flex justify-center pt-3 pb-2">
+                <iframe
+                  id="Iframe1Mobile"
+                  src="https://dunsregistered.dnb.com/SealAuthentication.aspx?Cid=1"
+                  width="114"
+                  height="97"
+                  frameBorder="0"
+                  scrolling="no"
+                  title="Dun & Bradstreet Registered Seal"
+                />
+              </div>
 
             </div>
           </motion.div>
