@@ -2,7 +2,9 @@ import { motion } from "motion/react";
 
 const whatsappNumber = "919664333826";
 
-export default function Contact() {
+export default function Contact({ headingLevel = "h2" }) {
+  const Heading = headingLevel;
+
   function handleSubmit(event) {
     event.preventDefault();
 
@@ -58,9 +60,9 @@ ${message}
             Business Enquiry
           </p>
 
-          <h2 className="mt-4 font-serif text-4xl font-bold text-[#713817] md:text-5xl">
+          <Heading className="mt-4 font-serif text-4xl font-bold text-[#713817] md:text-5xl">
             Request a White Label Quote
-          </h2>
+          </Heading>
 
           <p className="mx-auto mt-5 max-w-2xl leading-7 text-gray-600">
             Share your requirements and our team will guide

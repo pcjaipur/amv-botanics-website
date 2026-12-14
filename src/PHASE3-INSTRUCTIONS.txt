@@ -1,0 +1,33 @@
+AMV BOTANICS - SEO PHASE 3
+
+This package updates two existing files:
+1. index.html
+2. src/seo/SEOHead.jsx
+
+IMPLEMENTATION
+- Back up your current project first.
+- Extract this ZIP.
+- Replace index.html in the project root.
+- Replace src/seo/SEOHead.jsx in the project.
+- Do not delete or replace other folders or files.
+
+WHAT THIS PHASE DOES
+- Corrects Organization schema foundingDate to 2007, as confirmed by the company.
+- Adds founder and business contact information already present in the supplied project/profile.
+- Adds page-specific BreadcrumbList JSON-LD when a route is opened.
+- Keeps unique title, meta description, canonical and social metadata for each React route.
+
+IMPORTANT LIMITATION
+This is metadata and structured-data improvement for the existing Vite React SPA. It does NOT generate static HTML snapshots or implement SSR/prerendering. That needs a separate build/deployment change and must be tested against the actual Vercel configuration before use.
+
+TEST
+1. Run: npm run build
+2. Run: npm run dev
+3. Open /, /about-us/, /products/, /export/ and /contact/.
+4. For each page, use View Page Source and note that SPA page-specific metadata may not appear there yet; inspect rendered DOM in DevTools instead.
+5. After deployment, validate the homepage and representative pages with Google's Rich Results Test and URL Inspection in Search Console.
+
+VERIFY BUSINESS DETAILS BEFORE PUBLISHING
+- Confirm the street address and telephone are still current.
+- Keep foundingDate 2007 as confirmed by the company.
+- Do not add product ratings, review counts, certificate claims or product schema unless supporting details are accurate and visible on the page.

@@ -1,4 +1,5 @@
 
+
 import { motion } from "motion/react";
 
 const companyValues = [
@@ -22,9 +23,11 @@ const companyValues = [
   },
 ];
 
-export default function About() {
+export default function About({ headingLevel = "h2" }) {
+  const Heading = headingLevel;
+
   return (
-    <div className="min-h-screen bg-[#F8F5EC] text-[#173D2B]">
+    <div id="about" className="min-h-screen scroll-mt-24 bg-[#F8F5EC] text-[#173D2B]">
 
       {/* About Hero */}
       <section className="px-6 py-24 md:px-16">
@@ -40,14 +43,14 @@ export default function About() {
               About AMV Botanics
             </p>
 
-            <h1 className="mt-6 font-serif text-5xl leading-tight md:text-7xl">
+            <Heading className="mt-6 font-serif text-5xl leading-tight md:text-7xl">
               A Journey Rooted
               <br />
 
               <span className="italic text-[#9A7438]">
                 in Ayurveda.
               </span>
-            </h1>
+            </Heading>
 
             <p className="mt-8 max-w-2xl text-lg leading-8 text-[#647267]">
               AMV Botanics Pvt. Ltd. is an Ayurvedic products
@@ -65,9 +68,9 @@ export default function About() {
                 Our Story
               </p>
 
-              <h2 className="mt-6 font-serif text-4xl">
-                Since 2008
-              </h2>
+              <h3 className="mt-6 font-serif text-4xl">
+                Manufacturing Since 2008
+              </h3>
 
               <p className="mt-6 leading-8 text-[#647267]">
                 Our manufacturing journey began in 2008
@@ -91,14 +94,14 @@ export default function About() {
                 Who We Are
               </p>
 
-              <h2 className="mt-6 font-serif text-4xl leading-tight md:text-5xl">
+              <h3 className="mt-6 font-serif text-4xl leading-tight md:text-5xl">
                 Tradition Meets
                 <br />
 
                 <span className="italic text-[#9A7438]">
                   Experience.
                 </span>
-              </h2>
+              </h3>
 
               <p className="mt-7 leading-8 text-[#647267]">
                 At AMV Botanics, we believe that Ayurveda

@@ -24,15 +24,13 @@ export default function Hero() {
             transition={{ duration: 0.8 }}
           >
             <p className="mb-6 text-xs font-semibold uppercase tracking-[0.3em] text-[#9A7438]">
-              Ayurvedic Products Manufacturer Since 2007
+              Established in Jaipur in 2007 · Ayurvedic Manufacturing Since 2008
             </p>
 
             <h1 className="text-5xl font-medium leading-[1.15] tracking-tight md:text-7xl">
-              Rooted in Ayurveda.
-              <br />
-
-              <span className="font-serif italic text-[#9A7438]">
-                Dedicated to Wellness.
+              Ayurvedic & Herbal Products Manufacturer
+              <span className="mt-2 block font-serif italic text-[#9A7438]">
+                Rooted in Ayurveda. Dedicated to Wellness.
               </span>
             </h1>
 
@@ -44,8 +42,7 @@ export default function Hero() {
             <p className="mt-5 max-w-xl leading-7 text-[#647267]">
               Inspired by the timeless wisdom of Ayurveda and
               its traditional principles of formulation,
-              AMV Botanics Pvt. Ltd. has been dedicated to
-              Ayurvedic product manufacturing since 2008.
+              AMV Botanics Private Limited, established in Jaipur in 2007, has pursued Ayurvedic product manufacturing since 2008.
             </p>
 
             <p className="mt-4 max-w-xl leading-7 text-[#647267]">
@@ -111,7 +108,7 @@ export default function Hero() {
               {/* Video Overlay */}
               <div className="absolute inset-0 bg-gradient-to-t from-[#173D2B]/75 via-transparent to-[#173D2B]/10" />
 
-              <div className="absolute bottom-8 left-6 right-6 z-10 text-center md:bottom-12">
+              <div className="absolute bottom-8 left-6 right-6 z-10 text-center md:bottom-10">
                 <p className="font-serif text-3xl italic text-white drop-shadow-md md:text-4xl">
                   Ancient Wisdom
                 </p>
@@ -122,13 +119,13 @@ export default function Hero() {
               </div>
 
               {/* Floating Label */}
-              <div className="absolute bottom-6 left-6 rounded-2xl border border-white/50 bg-white/70 px-5 py-4 backdrop-blur-md md:bottom-10 md:left-10">
+              <div className="absolute left-5 top-5 z-20 rounded-2xl border border-white/50 bg-white/85 px-5 py-4 shadow-lg backdrop-blur-md md:left-8 md:top-8">
                 <p className="text-xs uppercase tracking-widest text-[#8B754B]">
                   Our Heritage
                 </p>
 
-                <p className="mt-1 font-serif text-xl text-[#173D2B]">
-                  Since 2008
+                <p className="mt-1 font-serif text-lg text-[#173D2B] md:text-xl">
+                  Manufacturing since 2008
                 </p>
               </div>
 

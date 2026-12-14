@@ -18,7 +18,15 @@ export default function ProductMarquee() {
   ];
 
   return (
-    <div className="product-marquee">
+    <section id="products" aria-labelledby="products-heading" className="scroll-mt-24 bg-[#F8F5EC] px-6 py-12 md:px-16">
+      <div className="mx-auto max-w-7xl">
+        <div className="mb-8 text-center">
+          <p className="text-xs font-semibold uppercase tracking-[0.3em] text-[#9A7438]">Our Product Portfolio</p>
+          <h2 id="products-heading" className="mt-3 font-serif text-3xl text-[#173D2B] md:text-4xl">Ayurvedic & Herbal Product Range</h2>
+          <p className="mx-auto mt-4 max-w-3xl leading-7 text-[#647267]">Explore selected product names from AMV Botanics’ herbal juice, syrup, personal care, hair care, powder, drops and oral care ranges. Contact our team for current availability, specifications and bulk manufacturing enquiries.</p>
+        </div>
+      </div>
+      <div className="product-marquee">
       <div className="product-marquee-track">
 
         {/* First set of products */}
@@ -40,6 +48,7 @@ export default function ProductMarquee() {
         </div>
 
       </div>
-    </div>
+      </div>
+    </section>
   );
 }

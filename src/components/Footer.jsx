@@ -59,7 +59,7 @@ export default function Footer() {
 
         {/* About AMV */}
         <div>
-          <a href="#home" className="inline-block font-serif text-2xl font-semibold text-white">
+          <a href="/" className="inline-block font-serif text-2xl font-semibold text-white">
             AMV Botanics
           </a>
 
@@ -103,7 +103,7 @@ export default function Footer() {
             {productCategories.map((category, index) => (
               <li key={category} className="flex gap-2">
                 <span className="text-[#D4B77B]">{index + 1}.</span>
-                <a href="#products" className="transition hover:text-white">
+                <a href="/products/" className="transition hover:text-white">
                   {category}
                 </a>
               </li>

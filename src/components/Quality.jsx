@@ -33,7 +33,8 @@ const certifications = [
   },
 ];
 
-export default function Quality() {
+export default function Quality({ headingLevel = "h2" }) {
+  const Heading = headingLevel;
   return (
     <section
       id="quality"
@@ -52,9 +53,9 @@ export default function Quality() {
             Our Commitment
           </p>
 
-          <h2 className="mt-4 font-serif text-4xl font-bold text-green-950 md:text-5xl">
+          <Heading className="mt-4 font-serif text-4xl font-bold text-green-950 md:text-5xl">
             Quality & Certifications
-          </h2>
+          </Heading>
 
           <p className="mx-auto mt-5 max-w-3xl leading-8 text-gray-600">
             At AMV Botanics Pvt. Ltd., quality is inspired by

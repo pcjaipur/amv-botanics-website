@@ -208,11 +208,11 @@ function Navbar() {
 
   // Navigation links
   const navLinks = [
-    { name: "Home", href: "#home" },
-    { name: "About", href: "#about" },
-    { name: "Facilities", href: "#private-label" },
-    { name: "Quality", href: "#quality" },
-    { name: "Contact", href: "#contact" },
+    { name: "Home", href: "/" },
+    { name: "About", href: "/about-us/" },
+    { name: "Facilities", href: "/manufacturing-facilities/" },
+    { name: "Quality", href: "/quality/" },
+    { name: "Contact", href: "/contact/" },
   ];
 
   const selectedCategory = productCategories.find(
@@ -236,7 +236,7 @@ function Navbar() {
 
         {/* COMPANY NAME / LOGO */}
         <a
-          href="#home"
+          href="/"
           onClick={closeMenus}
           className="shrink-0"
         >
@@ -325,7 +325,7 @@ function Navbar() {
                         </h3>
 
                         <a
-                          href="#products"
+                          href="/products/"
                           onClick={closeMenus}
                           className="text-xs font-semibold text-amber-700 hover:text-green-900"
                         >
@@ -347,7 +347,7 @@ function Navbar() {
                               {subcategory.products.map((product) => (
                                 <a
                                   key={product}
-                                  href="#products"
+                                  href="/products/"
                                   onClick={closeMenus}
                                   className="text-sm text-green-900 transition hover:translate-x-1 hover:text-amber-700"
                                 >
@@ -392,7 +392,7 @@ function Navbar() {
           />
 
           <a
-            href="#contact"
+            href="/contact/"
             onClick={closeMenus}
             className="whitespace-nowrap rounded-full bg-green-900 px-5 py-3 text-sm font-semibold text-white transition hover:bg-green-800"
           >
@@ -481,7 +481,7 @@ function Navbar() {
                                 {subcategory.products.map((product) => (
                                   <a
                                     key={product}
-                                    href="#products"
+                                    href="/products/"
                                     onClick={closeMenus}
                                     className="text-sm text-green-800 transition hover:text-amber-700"
                                   >
@@ -495,7 +495,7 @@ function Navbar() {
                       ))}
 
                       <a
-                        href="#products"
+                        href="/products/"
                         onClick={closeMenus}
                         className="block rounded-full bg-green-900 px-5 py-3 text-center text-sm font-semibold text-white"
                       >
@@ -520,7 +520,7 @@ function Navbar() {
 
               {/* MOBILE BUSINESS ENQUIRY */}
               <a
-                href="#contact"
+                href="/contact/"
                 onClick={closeMenus}
                 className="rounded-full bg-green-900 px-5 py-3 text-center font-semibold text-white"
               >
